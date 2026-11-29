@@ -30,7 +30,7 @@ The dataset contains vegetable production statistics by regency/city and commodi
 
 **Data Source:** Statistics Indonesia (BPS), South Sumatra Province.
 
-[Official BPS South Sumatra Website](https://sumsel.bps.go.id/)
+[Access the Original Dataset – BPS South Sumatra](https://sumsel.bps.go.id/id/statistics-table/3/ZUhFd1JtZzJWVVpqWTJsV05XTllhVmhRSzFoNFFUMDkjMw%3D%3D/produksi-tanaman-sayuran-menurut-kabupaten-kota-dan-jenis-tanaman-di-provinsi-sumatera-selatan--2023.html?year=2023)
 
 ## Methodology
 
@@ -59,14 +59,14 @@ The project follows a structured data processing workflow:
 ## Repository Structure
 
 ```text
-Tubes_Komstat_GitHub/
+data-wrangling-produksi-sayuran-sumsel/
 ├── dataset/          # Raw and supporting datasets
 ├── src/              # R Markdown source code
 ├── report/           # Project report
 ├── poster/           # Project poster
 ├── presentation/     # Presentation slides
 ├── references/       # Research references
-└── README.md          # Project documentation
+└── README.md         # Project documentation
 ```
 
 ## Results
@@ -77,12 +77,18 @@ The analysis provides a structured overview of regional and commodity-level prod
 
 For further details, refer to the project report and presentation included in this repository.
 
+## Project Presentation Video
+
+Watch the project presentation through the following link:
+
+[View Project Presentation Video – Google Drive](https://drive.google.com/file/d/1uHFTkzk-G0CO8kfYX9glE86RvFgbFKvt/view?usp=sharing)
+
 ## How to Run
 
 1. Clone this repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/AdityaTq/data-wrangling-produksi-sayuran-sumsel.git
    ```
 
 2. Open the R Markdown file in the `src/` directory using RStudio.
