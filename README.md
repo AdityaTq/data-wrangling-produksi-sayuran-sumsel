@@ -1,99 +1,107 @@
-# Penerapan Teknik Data Wrangling pada Data Produksi Tanaman Sayuran Provinsi Sumatera Selatan Tahun 2023
+# Data Wrangling and Visualization of Vegetable Production in South Sumatra (2023)
 
-## Deskripsi Proyek
+## Overview
 
-Proyek ini merupakan Tugas Besar mata kuliah Komputasi Statistika yang membahas penerapan teknik **Data Wrangling** pada data produksi tanaman sayuran di Provinsi Sumatera Selatan tahun 2023.
+This project focuses on the application of data wrangling techniques to vegetable production data in South Sumatra, Indonesia, for the year 2023.
 
-Penelitian ini berfokus pada proses pembersihan, transformasi, pengolahan, dan visualisasi data untuk meningkatkan kualitas dataset agar lebih terstruktur, konsisten, dan siap digunakan dalam analisis statistik.
+The analysis was conducted using R to transform raw statistical data into a structured and analysis-ready dataset. The workflow includes data cleaning, transformation, feature engineering, aggregation, and visualization to explore vegetable production patterns across regencies/cities and commodity types.
 
-## Tujuan
+This project was developed as part of the **Statistical Computing** course at the Department of Data Science, Institut Teknologi Sumatera (ITERA).
 
-- Mengidentifikasi permasalahan pada dataset produksi tanaman sayuran.
-- Melakukan pembersihan dan penanganan missing values.
-- Menyeragamkan struktur dan tipe data.
-- Membentuk variabel baru untuk mendukung analisis.
-- Melakukan reshaping dan agregasi data.
-- Menyajikan informasi melalui visualisasi data.
+## Objectives
+
+- Identify and handle inconsistencies in raw statistical data.
+- Clean and standardize dataset structures and data types.
+- Transform raw data into an analysis-ready format.
+- Generate derived variables to support further analysis.
+- Aggregate production data by region and vegetable commodity.
+- Visualize production patterns to support data interpretation.
 
 ## Dataset
 
-Dataset yang digunakan bersumber dari Badan Pusat Statistik (BPS), dengan judul:
+The dataset contains vegetable production statistics by regency/city and commodity type in South Sumatra for 2023.
 
-*Produksi Tanaman Sayuran Menurut Kabupaten/Kota dan Jenis Tanaman di Provinsi Sumatera Selatan, 2023.*
+| Attribute | Description |
+|---|---|
+| Region | Regency/city in South Sumatra |
+| Commodity | Type of vegetable |
+| Production | Production volume |
+| Period | 2023 |
 
-Sumber data: [BPS Provinsi Sumatera Selatan](https://sumsel.bps.go.id/id/statisticstable/3/ZUhFd1JtZzJWVVpqWTJsV05XTllhVmhRSzFoNF FUMDkjMw%3D%3D/produksi-tanaman-sayuran-menurut-kabupaten-kota-dan-jenis-tanaman-di-provinsi-sumatera-selatan--2023.html?year=2023)
+**Data Source:** Statistics Indonesia (BPS), South Sumatra Province.
 
-## Metodologi
+[Official BPS South Sumatra Website](https://sumsel.bps.go.id/)
 
-Tahapan pengolahan data yang dilakukan meliputi:
+## Methodology
 
-1. **Data Cleaning** – Menghapus baris non-data dan menangani nilai yang hilang.
-2. **Data Transformation** – Mengubah tipe data dan menyeragamkan nama variabel.
-3. **Feature Creation** – Membentuk variabel total produksi, total cabai, persentase kontribusi cabai, dan total jamur.
-4. **Sorting** – Mengurutkan wilayah berdasarkan total produksi.
-5. **Recoding** – Mengelompokkan tingkat produksi dan tipe wilayah.
-6. **Reshaping** – Mengubah struktur data dari format wide menjadi long.
-7. **Aggregation** – Menghitung total produksi berdasarkan komoditas.
-8. **Data Visualization** – Menyajikan hasil pengolahan melalui grafik.
+The project follows a structured data processing workflow:
 
-## Tools & Technologies
+1. **Data Loading** — Importing raw statistical data into R.
+2. **Data Cleaning** — Removing irrelevant records and handling missing or inconsistent values.
+3. **Data Transformation** — Standardizing column names, data types, and data formats.
+4. **Feature Engineering** — Creating derived variables to support the analysis.
+5. **Data Aggregation** — Summarizing production data across regions and commodities.
+6. **Data Visualization** — Presenting the processed data through graphical representations.
 
-- R
-- RStudio
-- R Markdown
-- Tidyverse
-- Readr
-- Dplyr
-- Tidyr
-- Ggplot2
+## Technology Stack
 
-## Hasil Proyek
+| Technology | Purpose |
+|---|---|
+| R | Data processing and statistical computing |
+| RStudio | Development environment |
+| R Markdown | Reproducible analysis and reporting |
+| Tidyverse | Data manipulation workflow |
+| dplyr | Data transformation and aggregation |
+| tidyr | Data reshaping |
+| ggplot2 | Data visualization |
+| readr | Data importing |
 
-Hasil pengolahan data mencakup:
-
-- Dataset yang telah melalui proses pembersihan.
-- Variabel turunan untuk analisis produksi sayuran.
-- Pengurutan wilayah berdasarkan total produksi.
-- Pengelompokan tingkat produksi dan tipe wilayah.
-- Agregasi produksi berdasarkan komoditas.
-- Visualisasi distribusi produksi sayuran di Sumatera Selatan.
-
-## Struktur Repository
+## Repository Structure
 
 ```text
-├── dataset/
-├── src/
-├── report/
-├── poster/
-├── presentation/
-├── references/
-└── README.md
+Tubes_Komstat_GitHub/
+├── dataset/          # Raw and supporting datasets
+├── src/              # R Markdown source code
+├── report/           # Project report
+├── poster/           # Project poster
+├── presentation/     # Presentation slides
+├── references/       # Research references
+└── README.md          # Project documentation
 ```
 
-## Cara Menjalankan Proyek
+## Results
 
-1. Pastikan R dan RStudio sudah terpasang.
-2. Unduh atau clone repository ini.
-3. Buka file R Markdown pada folder `src/`.
-4. Pastikan dataset tersedia pada folder `dataset/`.
-5. Instal package yang diperlukan jika belum tersedia.
-6. Jalankan proses Knit melalui RStudio untuk menghasilkan laporan HTML.
+The project produces a cleaned and transformed dataset along with visualizations of vegetable production across regencies/cities and commodity types in South Sumatra.
 
-## Anggota Kelompok
+The analysis provides a structured overview of regional and commodity-level production patterns based on the available 2023 statistical data.
 
-| Nama | NIM |
-|---|---|
-| Aditya Taufiqurrohman | 123450032 |
-| Nurul Izzah Istiqomah | 123450054 |
-| Fathya Intami Gusda | 123450095 |
-| Cindy Laura Manik | 123450112 |
+For further details, refer to the project report and presentation included in this repository.
 
-## Kontribusi Anggota
+## How to Run
 
-Proyek ini dikerjakan secara berkelompok dengan pembagian tugas pada bagian pemrograman, penyusunan laporan, penyuntingan video, dan pembuatan poster.
+1. Clone this repository:
 
-## Mata Kuliah
+   ```bash
+   git clone <repository-url>
+   ```
 
-**Komputasi Statistika**  
-Program Studi Sains Data  
-Institut Teknologi Sumatera (ITERA)
+2. Open the R Markdown file in the `src/` directory using RStudio.
+3. Ensure the dataset is available in the `dataset/` directory.
+4. Check the dataset path in the source code.
+5. Install the required R packages if they are not already available.
+6. Run the R Markdown file using **Knit** to generate the HTML report.
+
+## Project Team
+
+- Aditya Taufiqurrohman
+- Nurul Izzah Istiqomah
+- Fathya Intami Gusda
+- Cindy Laura Manik
+
+## Academic Information
+
+**Course:** Statistical Computing  
+**Program:** Data Science  
+**Institution:** Institut Teknologi Sumatera (ITERA)  
+**Project:** Group Assignment  
+**Year:** 2025
